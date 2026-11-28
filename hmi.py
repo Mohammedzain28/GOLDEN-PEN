@@ -43,7 +43,9 @@ FG_DIM = "#7a8fa8"
 HEADER = "#0d1b2a"
 
 COMP_COLORS = {          # same as anim.py
-    "barrel":    "#3498db",
+
+
+    "barrel":    "#DAA520",
     "tip":       "#DAA520",
     "cartridge": "#DAA520",
     "cap":       "#e74c3c",
