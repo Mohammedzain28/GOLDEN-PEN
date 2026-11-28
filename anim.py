@@ -29,11 +29,17 @@ random.seed(42)
 # ---------------------------------------------------------------------------
 COMPONENT_TYPES = ["barrel", "tip", "cartridge", "cap"]
 COLORS = {
-    "barrel":    "#3498db",
-    "tip":       "#9b59b6",
-    "cartridge": "#2ecc71",
+
+    "tip":       "#DAA520",
+    "barrel":    "#DAA520",
+ 
+
+    "cartridge": "#DAA520",
+
+    "pen":       "#DAA520",
+
     "cap":       "#DAA520",
-    "pen":       "#f39c12",
+  
 }
 
 X_MAKER, X_QC, X_BIN          = 1.5, 3.5, 5.5
