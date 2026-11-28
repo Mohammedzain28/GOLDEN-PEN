@@ -31,7 +31,7 @@ COMPONENT_TYPES = ["barrel", "tip", "cartridge", "cap"]
 COLORS = {
     "barrel":    "#3498db",
     "tip":       "#DAA520",
-    "cartridge": "#2ecc71",
+    "cartridge": "#DAA520",
     "cap":       "#e74c3c",
     "pen":       "#f39c12",
 }
